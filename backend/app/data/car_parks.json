@@ -1,0 +1,21 @@
+{
+  "_note": "Reference list for the prototype. Locations and capacities are approximate and must be verified against the official ZTM / api.um.warszawa.pl dataset once the API key is obtained.",
+  "car_parks": [
+    {"id": "pr-mlociny", "name": "P+R Metro Młociny", "type": "pr", "address": "ul. Kasprowicza / Pstrowskiego", "lat": 52.2907, "lng": 20.9296, "capacity": 1061, "station_name": "Metro Młociny", "station_mode": "metro", "station_walk_m": 180},
+    {"id": "pr-marymont", "name": "P+R Metro Marymont", "type": "pr", "address": "ul. Marymoncka 42", "lat": 52.2719, "lng": 20.9715, "capacity": 275, "station_name": "Metro Marymont", "station_mode": "metro", "station_walk_m": 120},
+    {"id": "pr-brodno", "name": "P+R Metro Bródno", "type": "pr", "address": "ul. Kondratowicza", "lat": 52.2931, "lng": 21.0262, "capacity": 550, "station_name": "Metro Bródno", "station_mode": "metro", "station_walk_m": 150},
+    {"id": "pr-wilanowska", "name": "P+R Metro Wilanowska", "type": "pr", "address": "al. Wilanowska / Puławska", "lat": 52.1812, "lng": 21.0233, "capacity": 245, "station_name": "Metro Wilanowska", "station_mode": "metro", "station_walk_m": 210},
+    {"id": "pr-stoklosy", "name": "P+R Metro Stokłosy", "type": "pr", "address": "ul. Ciszewskiego", "lat": 52.1561, "lng": 21.0339, "capacity": 112, "station_name": "Metro Stokłosy", "station_mode": "metro", "station_walk_m": 140},
+    {"id": "pr-krakowska", "name": "P+R Al. Krakowska", "type": "pr", "address": "al. Krakowska / Hynka", "lat": 52.1793, "lng": 20.9471, "capacity": 300, "station_name": "Tram Hynka", "station_mode": "tram", "station_walk_m": 250},
+    {"id": "pr-polczynska", "name": "P+R Połczyńska", "type": "pr", "address": "ul. Połczyńska", "lat": 52.2256, "lng": 20.9081, "capacity": 340, "station_name": "Tram Połczyńska (Os. Górczewska)", "station_mode": "tram", "station_walk_m": 200},
+    {"id": "pr-ursus", "name": "P+R Ursus-Niedźwiadek", "type": "pr", "address": "ul. Orląt Lwowskich", "lat": 52.1957, "lng": 20.8843, "capacity": 270, "station_name": "SKM Ursus-Niedźwiadek", "station_mode": "rail", "station_walk_m": 120},
+    {"id": "pr-jeziorki", "name": "P+R Jeziorki", "type": "pr", "address": "ul. Karczunkowska", "lat": 52.1290, "lng": 20.9931, "capacity": 150, "station_name": "Warszawa Jeziorki", "station_mode": "rail", "station_walk_m": 100},
+    {"id": "pr-anin", "name": "P+R Anin SKM", "type": "pr", "address": "ul. Kajki", "lat": 52.2196, "lng": 21.1768, "capacity": 105, "station_name": "SKM Anin", "station_mode": "rail", "station_walk_m": 90},
+    {"id": "pr-wawer", "name": "P+R Wawer SKM", "type": "pr", "address": "ul. Żegańska", "lat": 52.2255, "lng": 21.1545, "capacity": 80, "station_name": "SKM Wawer", "station_mode": "rail", "station_walk_m": 110},
+    {"id": "city-defilad", "name": "Parking Plac Defilad", "type": "city", "address": "pl. Defilad 1", "lat": 52.2311, "lng": 21.0072, "capacity": 480, "station_name": "Metro Centrum", "station_mode": "metro", "station_walk_m": 250},
+    {"id": "city-pilsudskiego", "name": "Parking pl. Piłsudskiego", "type": "city", "address": "pl. Piłsudskiego", "lat": 52.2410, "lng": 21.0115, "capacity": 470, "station_name": "Metro Świętokrzyska", "station_mode": "metro", "station_walk_m": 600},
+    {"id": "city-stadion", "name": "Parking Stadion Narodowy", "type": "city", "address": "al. Poniatowskiego 1", "lat": 52.2385, "lng": 21.0460, "capacity": 1700, "station_name": "Metro Stadion Narodowy", "station_mode": "metro", "station_walk_m": 350},
+    {"id": "city-pole-mokotowskie", "name": "Parking Pole Mokotowskie", "type": "city", "address": "al. Niepodległości", "lat": 52.2128, "lng": 21.0045, "capacity": 150, "station_name": "Metro Pole Mokotowskie", "station_mode": "metro", "station_walk_m": 350},
+    {"id": "city-politechnika", "name": "Parking Politechnika", "type": "city", "address": "ul. Nowowiejska", "lat": 52.2196, "lng": 21.0115, "capacity": 120, "station_name": "Metro Politechnika", "station_mode": "metro", "station_walk_m": 300}
+  ]
+}

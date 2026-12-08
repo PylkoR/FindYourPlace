@@ -1,0 +1,24 @@
+{
+  "_note": "Offline gazetteer used when Nominatim is disabled or unreachable (demo safety net).",
+  "places": [
+    {"name": "Plac Defilad 1, Warszawa", "aliases": ["plac defilad", "pkin", "pałac kultury", "palac kultury"], "lat": 52.2318, "lng": 21.0060},
+    {"name": "Politechnika Warszawska, pl. Politechniki 1", "aliases": ["politechnika", "pw", "plac politechniki"], "lat": 52.2203, "lng": 21.0105},
+    {"name": "Uniwersytet Warszawski, Krakowskie Przedmieście 26/28", "aliases": ["uw", "uniwersytet", "krakowskie przedmieście"], "lat": 52.2403, "lng": 21.0189},
+    {"name": "Dworzec Centralny, al. Jerozolimskie 54", "aliases": ["dworzec centralny", "centralny"], "lat": 52.2289, "lng": 21.0030},
+    {"name": "Rondo ONZ", "aliases": ["rondo onz", "onz"], "lat": 52.2329, "lng": 20.9983},
+    {"name": "Stare Miasto, Rynek", "aliases": ["stare miasto", "rynek", "old town"], "lat": 52.2497, "lng": 21.0122},
+    {"name": "Mokotów, Galeria Mokotów", "aliases": ["galeria mokotów", "galeria mokotow", "mokotów", "mokotow"], "lat": 52.1800, "lng": 21.0035},
+    {"name": "Centrum Nauki Kopernik", "aliases": ["kopernik", "cnk"], "lat": 52.2419, "lng": 21.0287},
+    {"name": "Szpital Banacha (UCK WUM)", "aliases": ["banacha", "szpital banacha"], "lat": 52.2105, "lng": 20.9836},
+    {"name": "Lotnisko Chopina", "aliases": ["lotnisko", "okęcie", "okecie", "chopin"], "lat": 52.1700, "lng": 20.9730},
+    {"name": "Ursynów, Metro Imielin", "aliases": ["ursynów", "ursynow", "imielin"], "lat": 52.1490, "lng": 21.0454},
+    {"name": "Bielany, AWF", "aliases": ["bielany", "awf"], "lat": 52.2860, "lng": 20.9600},
+    {"name": "Wola, Rondo Daszyńskiego", "aliases": ["wola", "daszyńskiego", "daszynskiego"], "lat": 52.2302, "lng": 20.9837},
+    {"name": "Praga, Dworzec Wileński", "aliases": ["praga", "wileński", "wilenski"], "lat": 52.2545, "lng": 21.0352},
+    {"name": "Marki, centrum", "aliases": ["marki"], "lat": 52.3240, "lng": 21.1050},
+    {"name": "Piaseczno, Rynek", "aliases": ["piaseczno"], "lat": 52.0815, "lng": 21.0238},
+    {"name": "Pruszków, centrum", "aliases": ["pruszków", "pruszkow"], "lat": 52.1700, "lng": 20.8120},
+    {"name": "Wawer, Wał Miedzeszyński", "aliases": ["wawer"], "lat": 52.2050, "lng": 21.1700},
+    {"name": "Łomianki, centrum", "aliases": ["łomianki", "lomianki"], "lat": 52.3340, "lng": 20.8870}
+  ]
+}
